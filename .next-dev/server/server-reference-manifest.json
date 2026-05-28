@@ -1,0 +1,17 @@
+{
+  "node": {
+    "60540bf8ae3623b727cb805e8d5ba9a44f03b8675f": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsymbol%2FDesktop%2Fmiami-exotic-rentals%2Fapp%2Factions.ts%22%2C%5B%5B%2260540bf8ae3623b727cb805e8d5ba9a44f03b8675f%22%2C%22submitQuote%22%5D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "ITt6zXKA8rxojNw0viqP++vZ1mQCrtZJ4lrFchkqOrE="
+}
